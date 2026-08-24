@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <AssemblyName>CKGitBridge</AssemblyName>
+    <RootNamespace>CKGitBridge</RootNamespace>
+    <Version>0.3.2</Version>
+    <Company>CK Git Bridge Contributors</Company>
+    <Product>CK Git Bridge</Product>
+    <Description>Session backups from Bethesda Creation Kit editors to Git repositories.</Description>
+    <PackageLicenseExpression>GPL-3.0-only</PackageLicenseExpression>
+    <Copyright>Copyright © 2026 CK Git Bridge Contributors</Copyright>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Assets\Fonts\Inconsolata-Regular.ttf" />
+    <EmbeddedResource Include="Assets\Fonts\Inconsolata-Bold.ttf" />
+    <EmbeddedResource Include="Assets\Fonts\Roboto-Regular.ttf" />
+  </ItemGroup>
+</Project>
