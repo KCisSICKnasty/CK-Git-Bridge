@@ -1,5 +1,5 @@
 {
-  "schema_version": "1.0.0",
+  "schema_version": "1.1.0",
   "repo": "KCisSICKnasty/CK-Git-Bridge",
   "upstream": "gavingaile/CK-Git-Bridge",
   "author": "kcissicknasty",
@@ -14,5 +14,24 @@
   "env_overrides": {
     "XEDIT_EXE": "LIBNASTY_XEDIT_EXE",
     "GAME_DATA": "LIBNASTY_FO4_DATA"
+  },
+  "code_style": {
+    "allow_comments": false
+  },
+  "active_suite_focus": [
+    "FCOMiC",
+    "PALADIN",
+    "Radhorses",
+    "Bad Blood",
+    "Cohesion",
+    "Coyote-Tobacco-Chew",
+    "MERGEnasty",
+    "CURATEnasty",
+    "STAGEnasty"
+  ],
+  "esl_policy": {
+    "prefer_esl_flag": true,
+    "esl_range_min": "0x800",
+    "esl_range_max": "0xFFF"
   }
 }
