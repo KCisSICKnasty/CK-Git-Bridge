@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "repo": "KCisSICKnasty/CK-Git-Bridge",
+  "upstream": "gavingaile/CK-Git-Bridge",
+  "author": "kcissicknasty",
+  "suite": "SICKnasty Suite",
+  "protected_read_only_paths": [
+    "D:\\SICKnasty Suite",
+    "D:\\xEdit 4.1.5q",
+    "F:\\Claude\\backup\\Private Account Files",
+    "D:\\Claude\\_lightbox"
+  ],
+  "output_root": "F:\\Claude\\Claude outputs",
+  "env_overrides": {
+    "XEDIT_EXE": "LIBNASTY_XEDIT_EXE",
+    "GAME_DATA": "LIBNASTY_FO4_DATA"
+  }
+}
