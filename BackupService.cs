@@ -67,6 +67,9 @@ public sealed class BackupService
         var repository = NormalizeDirectory(profile.RepositoryPath);
         if (IsInside(source, repository) || IsInside(repository, source))
             throw new InvalidOperationException("The repository and mod source folders must be separate and must not contain one another.");
+        var protectedRoot = SicknastyConfig.GetProtectedRootMatch(repository);
+        if (protectedRoot is not null)
+            throw new InvalidOperationException($"The repository folder cannot be inside protected read-only path: {protectedRoot}");
         if (Path.GetPathRoot(source)?.TrimEnd('\\')?.Equals(source.TrimEnd('\\'), StringComparison.OrdinalIgnoreCase) == true)
             throw new InvalidOperationException("A whole drive cannot be used as the mod source folder.");
         if (repositorySubfolder.Length > 0)
